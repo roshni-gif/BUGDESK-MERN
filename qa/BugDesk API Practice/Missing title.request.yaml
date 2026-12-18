@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/bugs"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "title": "",
+      "description": "Valid credentials fail.",
+      "priority": "High",
+      "status": "Open"
+    }
+scripts:
+  - type: afterResponse
+    code: pm.test("HTTP 400", function () { pm.response.to.have.status(400); });
+    language: text/javascript
+order: 6000

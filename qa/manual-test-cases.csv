@@ -1,0 +1,14 @@
+ID,Scenario,Steps,Expected Result,Actual Result,Status
+TC01,Create valid bug,"Report bug; enter title and description; choose priority; submit",Bug appears in list with correct status,,Not run
+TC02,Required title,"Open form; leave title blank; enter description; submit",Form rejects submission,,Not run
+TC03,Whitespace-only title,"Enter spaces in title; enter description; submit",Backend rejects invalid title with 400,,Not run
+TC04,Update bug status,"Edit existing bug; select Resolved; save",Status and summary counts update,,Not run
+TC05,Update bug priority,"Edit existing bug; change priority to Critical; save",New priority appears,,Not run
+TC06,Search,"Search for unique part of a title",Only matching reports appear,,Not run
+TC07,Status filter,"Select Resolved",Only resolved reports appear,,Not run
+TC08,Cancel delete,"Click Delete; cancel confirmation",Bug remains,,Not run
+TC09,Confirm delete,"Click Delete; confirm",Bug is removed and summary updates,,Not run
+TC10,MongoDB persistence,"In MongoDB mode create a bug; restart server; reload",Bug still exists,,Not run
+TC11,Invalid priority API,"POST request with priority Unknown",API returns HTTP 400,,Not run
+TC12,Invalid ID API,"DELETE /api/bugs/not-an-id",API returns HTTP 400,,Not run
+TC13,Regression,"After updating a report repeat create and delete tests",CRUD functions still work,,Not run
