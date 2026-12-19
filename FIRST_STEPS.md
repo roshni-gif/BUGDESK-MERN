@@ -8,6 +8,5 @@
 6. Stop the server (Ctrl+C). Run `npm test` to check the API.
 7. Follow the MongoDB instructions in README.md. Run the app with `npm run dev`, create a bug, restart, and verify that it persists.
 8. Import the Postman collection and run the requests. Fill in the manual test cases.
-9. Practice the main concepts in INTERVIEW.md.
 
-Do not claim you know MERN until you can explain the code and demonstrate your work. Demo mode is only for practice; real MERN mode uses MongoDB.
+
