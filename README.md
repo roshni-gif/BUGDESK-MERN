@@ -105,11 +105,11 @@ Invalid input returns 400, a missing record returns 404, and unexpected server e
 
 Priorities: Low, Medium, High, Critical. Statuses: Open, In Progress, Resolved.
 
-## 7. QA practice
+## 7. QA 
 
 Use `npm test` to run automated tests. These test the real Express API with the memory repository, not a live MongoDB instance. Read the test descriptions in `tests/api.test.js`.
 
-Install Postman and import `qa/BugDesk.postman_collection.json`. Start the app, then execute the requests from top to bottom. The create request stores the returned bug ID for the update and delete requests. Review `qa/manual-test-cases.csv` and manually record actual results after testing.
+
 
 ## 8. Production build (optional)
 
