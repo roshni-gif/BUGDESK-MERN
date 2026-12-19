@@ -120,8 +120,3 @@ npm start
 
 With a valid .env, this serves the React build and API on http://localhost:5000. The application has no authentication or access-control roles, so do not deploy it publicly without implementing security.
 
-## 9. GitHub and interview preparation
-
-Create a GitHub repository, initialize Git in the project, and commit the code (the .gitignore already excludes .env, node_modules and dist). Never commit MongoDB credentials. Read INTERVIEW.md for a short explanation and learning plan.
-
-When describing this work, be honest that it is a guided learning project. Do not claim proficiency or QA execution you have not yet demonstrated yourself.
